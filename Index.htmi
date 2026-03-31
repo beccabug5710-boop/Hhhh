@@ -1,0 +1,23 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;title&gt;My Essays&lt;/title&gt;
+    &lt;style&gt;
+        body { font-family: Arial, sans-serif; max-width: 800px; margin: auto; padding: 20px; }
+        h1 { text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 10px; }
+        a { text-decoration: none; color: #2a5db0; }
+        a:hover { text-decoration: underline; }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    <h1>My Essays</h1>
+    <ul>
+        <li>&lt;a href="essay1.html"&gt;The Importance of Voting &lt;small&gt;(Published April 2024)&lt;/small&gt;</li>
+        <li>&lt;a href="essay2.html"&gt;The Wonders of Space Exploration &lt;small&gt;(Published May 2024)&lt;/small&gt;</li>
+        <li>&lt;a href="essay3.html"&gt;A Brief History of the Renaissance &lt;small&gt;(Published June 2024)&lt;/small&gt;</li>
+    </ul>
+&lt;/body&gt;
+&lt;/html&gt;
